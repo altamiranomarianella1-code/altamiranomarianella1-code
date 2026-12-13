@@ -8,7 +8,6 @@ Mi enfoque profesional combina el **desarrollo de software** con el **análisis 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=altamiranomarianella1-code&layout=compact&theme=tokyonight)
 
 <img align="right" width="230" src="./WhatsApp%20Image%202026-12-13%20at%2010.44.40.jpeg" />
 ### 🛠️ Tecnologías y Herramientas
