@@ -1,118 +1,53 @@
-# ¡Hola! Soy Marianella Jazmín Altamirano 👋
+<p align="center">
+  <!-- Reemplaza TU_USUARIO_GITHUB con tu nombre de usuario real de GitHub -->
+  <img src="https://komarev.com/ghpvc/?username=TU_USUARIO_GITHUB&style=plastic&color=ff69b4" alt="Profile Views"/>
+</p>
 
-Tengo 20 años, soy estudiante de tercer año de **Ingeniería en Informática** en la **Universidad Nacional Arturo Jauretche (UNAJ)** y me apasiona transformar datos en decisiones estratégicas y desarrollar soluciones de software eficientes.
+<p align="center">
+  <!-- Animación de contribución en tonos pastel/rosa (puedes usar la tuya si generas la Action) -->
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="Snake Game"/>
+</p>
 
-Mi enfoque profesional combina el **desarrollo de software** con el **análisis de datos, la inteligencia de negocios (Business Intelligence) y la inteligencia artificial**. Disfruto encarar proyectos de punta a punta: desde el diseño de estructuras de datos y lógica de programación hasta el modelado estadístico, la automatización y la visualización interactiva.
+<div align="center">
 
----
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<!-- ================= MITAD SUPERIOR DEL DIBUJO ================= -->
+<!-- Si creas una imagen de un corazón o flor partida en dos, sube la mitad superior a GitHub y pega su link aquí -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a9e,100:fecfef&height=120&section=header&text=Marianella%20Altamirano&fontSize=32&fontColor=6A0572&animation=fadeIn" width="100%" alt="Top Banner"/>
 
-<img align="right" width="230" src="./WhatsApp%20Image%202026-12-13%20at%2010.44.40.jpeg" />
-### 🛠️ Tecnologías y Herramientas
+<details>
+<summary>🌸 <b>Open Profile / Abrir Perfil</b> 🌸</summary>
 
-* **Lenguajes de Programación:** Python, C#, SQL.
-* **Análisis de Datos & Ciencia de Datos:** Pandas, Google Colab, Anaconda, análisis exploratorio de datos (EDA), modelado de Machine Learning (supervisado y no supervisado).
-* **Business Intelligence & Visualización:** Power BI (DAX, Power Query), Looker Studio, Excel avanzado, Google Sheets.
-* **Bases de Datos & Sistemas:** MySQL, diseño y administración de bases de datos relacionales, Sistemas Operativos.
-* **Control de Versiones & Entornos:** Git, GitHub, Visual Studio, VS Code.
+<br>
+<div>
+  <div align="center">
+      <!-- Reemplaza el src con el link de tu foto de perfil o avatar -->
+      <img height="180" style="border-radius: 50%;" alt="Avatar de Marianella Altamirano" src="https://avatars.githubusercontent.com/u/9919?s=200&v=4">
+  </div>
+  <div align="center">
+      <a href="https://git.io/typing-svg">
+        <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3500&pause=400&color=D63384&center=true&vCenter=true&width=650&lines=Hi!+I'm+Marianella+Jazm%C3%ADn+Altamirano;Software+Engineering+Student+%40+UNAJ;Data+Science+%26+Business+Intelligence;Transforming+data+into+strategic+decisions" alt="Typing SVG" />
+      </a>
+  </div>
+</div>
 
----
+<!-- ================= SECCIÓN EN ESPAÑOL ================= -->
+<details open>
+<summary>🇦🇷 <b>Versión en Español</b></summary>
+<br>
 
-### 🎓 Formación Complementaria y Certificaciones
+<details>
+<summary>✨ Sobre mí</summary>
+<div align="left">
 
-Además de mi carrera de grado, me mantengo en constante actualización a través de diversas especializaciones técnicas:
+/**
+ * @class MarianellaAltamirano
+ * @param {number} age - 20 years old.
+ * @param {string} location - Buenos Aires, Argentina.
+ * @param {string} education - 3rd-year Informatics Engineering Student @ UNAJ.
+ * @param {string} focus - Software Development, Data Science, Business Intelligence & AI.
+ * @param {string} strengths - End-to-end data analysis, statistical modeling & interactive visualization.
+ * @param {string} goal - Turning data into strategic decisions and building efficient software solutions.
+ * @returns {Object} Ready to collaborate on impactful projects.
+ */
 
-* **Ciencia de Datos e Inteligencia Artificial:**
-  * *Programa EnergIA Digital – Data Science* (Fundación YPF)
-  * *Ciencia de Datos* (Santander)
-  * *IA, Automatización y Bots* (Santander)
-  * *Introducción a la Inteligencia Artificial & Uso Práctico de Prompts*
-  * *Prompting Responsable* (Santander)
-* **Business Intelligence & Análisis:**
-  * *Certificación en Business Intelligence* (BI Consulting – Talento Tech)
-  * *Power BI* (Fundación YPF)
-  * *Excel* (Santander)
-* **Seguridad, Industria y Desarrollo Profesional:**
-  * *Ciberseguridad* (Fundación YPF)
-  * *Participación en SPE International*
-  * *Talleres de Portafolio Profesional en GitHub e IA aplicada al CV IT*
-
----
-
-### 💡 Proyectos Destacados
-
-* **Análisis de Retención Universitaria (Data Science):** Proyecto integrador desarrollado en Python donde analicé tasas de deserción y el impacto de las Becas Estratégicas Manuel Belgrano en distintas regiones de Argentina mediante técnicas de EDA y aprendizaje automático.
-* **Tableros de Control e Inteligencia de Negocios (BI):** Desarrollo de soluciones end-to-end de limpieza, modelado y visualización de indicadores clave (KPIs) utilizando Power BI, Looker Studio y Google Sheets.
-* **Catálogo E-Commerce en C#:** Diseño e implementación de una aplicación de consola/escritorio aplicando estructuras de datos avanzadas desde cero (árboles, heaps y grafos) para optimizar búsquedas y relaciones entre productos.
-
----
-
-### 📫 Contacto
-
-Si te interesa conectar, colaborar en algún proyecto o conocer más sobre mi perfil:
-
-* **Correo electrónico:** [altamiranomarianella1@gmail.com](mailto:altamiranomarianella1@gmail.com)
-* **LinkedIn:** https://www.linkedin.com/in/jazmin-altamirano-1ba27728a?utm_source=share_via&utm_content=profile&utm_medium=member_ios
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Hi! I'm Marianella Jazmín Altamirano 👋
-I'm 20 years old, a third-year Computer Engineering student at the National University Arturo Jauretche (UNAJ), and I'm passionate about turning data into strategic decisions and building efficient software solutions.
-
-My professional focus combines software development with data analysis, Business Intelligence (BI), and artificial intelligence. I enjoy tackling projects end-to-end: from designing data structures and programming logic to statistical modeling, automation, and interactive visualization.
-
-🛠️ Technologies & Tools
-Programming Languages: Python, C#, SQL.
-
-Data Analysis & Data Science: Pandas, Google Colab, Anaconda, Exploratory Data Analysis (EDA), Machine Learning modeling (supervised and unsupervised).
-
-Business Intelligence & Visualization: Power BI (DAX, Power Query), Looker Studio, Advanced Excel, Google Sheets.
-
-Databases & Systems: MySQL, relational database design and administration, Operating Systems.
-
-Version Control & Environments: Git, GitHub, Visual Studio, VS Code.
-
-🎓 Additional Training & Certifications
-Alongside my undergraduate degree, I continuously keep my skills up to date through various technical specializations:
-
-Data Science & Artificial Intelligence:
-
-EnergIA Digital Program – Data Science (Fundación YPF)
-
-Data Science (Santander)
-
-AI, Automation & Bots (Santander)
-
-Introduction to Artificial Intelligence & Practical Prompting
-
-Responsible Prompting (Santander)
-
-Business Intelligence & Analytics:
-
-Business Intelligence Certification (BI Consulting – Talento Tech)
-
-Power BI (Fundación YPF)
-
-Excel (Santander)
-
-Security, Industry & Professional Development:
-
-Cybersecurity (Fundación YPF)
-
-SPE International Participation
-
-GitHub Professional Portfolio & AI Applied to IT Resumes Workshops
-
-💡 Featured Projects
-University Retention Analysis (Data Science): Capstone project built in Python analyzing dropout rates and the impact of the Becas Estratégicas Manuel Belgrano scholarships across different regions of Argentina using EDA and machine learning techniques.
-
-Dashboards & Business Intelligence (BI): Development of end-to-end solutions for cleaning, modeling, and visualizing key performance indicators (KPIs) using Power BI, Looker Studio, and Google Sheets.
-
-E-Commerce Catalog in C#: Design and implementation of a console/desktop application built from scratch using advanced data structures (trees, heaps, and graphs) to optimize product search and relationships.
-
-📫 Contact
-If you'd like to connect, collaborate on a project, or learn more about my profile:
-
-Email: altamiranomarianella1@gmail.com
-
-LinkedIn: https://www.linkedin.com/in/jazmin-altamirano-1ba27728a?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+```js
