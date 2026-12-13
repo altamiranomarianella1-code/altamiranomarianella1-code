@@ -5,6 +5,9 @@ Tengo 20 años, soy estudiante de tercer año de **Ingeniería en Informática**
 Mi enfoque profesional combina el **desarrollo de software** con el **análisis de datos, la inteligencia de negocios (Business Intelligence) y la inteligencia artificial**. Disfruto encarar proyectos de punta a punta: desde el diseño de estructuras de datos y lógica de programación hasta el modelado estadístico, la automatización y la visualización interactiva.
 
 ---
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ### 🛠️ Tecnologías y Herramientas
 
