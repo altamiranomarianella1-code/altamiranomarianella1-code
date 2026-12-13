@@ -11,7 +11,7 @@ Mi enfoque profesional combina el **desarrollo de software** con el **análisis 
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=altamiranomarianella1-code&layout=compact&theme=tokyonight)
 
-
+<img align="right" width="230" src="./WhatsApp%20Image%202026-12-13%20at%2010.44.40.jpeg" />
 ### 🛠️ Tecnologías y Herramientas
 
 * **Lenguajes de Programación:** Python, C#, SQL.
