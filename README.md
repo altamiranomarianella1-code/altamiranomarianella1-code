@@ -10,7 +10,7 @@ Mi enfoque profesional combina el **desarrollo de software** con el **análisis 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=altamiranomarianella1-code&layout=compact&theme=tokyonight)
-<img align="right" width="200" src="LINK_DE_TU_IMAGEN" />
+
 
 ### 🛠️ Tecnologías y Herramientas
 
