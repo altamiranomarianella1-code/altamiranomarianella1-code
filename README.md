@@ -1,6 +1,6 @@
 <p align="center">
   <!-- Cambia TU_USUARIO_GITHUB por tu usuario real -->
-  <img src="https://komarev.com/ghpvc/?username=TU_USUARIO_GITHUB&style=plastic&color=ff69b4" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=altamiranomarianella1-code&style=plastic&color=ff69b4" alt="Profile Views"/>
 </p>
 
 <div align="center">
